@@ -1,0 +1,113 @@
+{
+  "name": "DataPulseLy",
+  "shortName": "DataPulseLy",
+  "tagline": "Local-first CSV analysis with AI insights",
+  "description": "Import a CSV, get column summaries and quick charts, and bring your own Gemini key to ask questions about your data and get insights. All data stays on your device. No servers, no accounts, no telemetry.",
+  "theme": "#be185d",
+  "category": "Productivity",
+  "price": 19.99,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "grid",
+  "free": {
+    "text": "Unlimited local CSV analysis plus up to ~20 AI insights per month",
+    "aiLimit": "up to ~20 AI insights per month"
+  },
+  "pro": {
+    "text": "Everything in Free, unlimited AI insights and export of your analysis",
+    "price": "$19.99 once"
+  },
+  "features": [
+    "Import a CSV and get column summaries: numeric min/max/average, category counts, missing values",
+    "Quick charts from your data (bar and line)",
+    "AI insights from your data in plain language (bring your own Gemini key)",
+    "Export your analysis (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Storage",
+      "value": "100% on-device (IndexedDB); nothing is uploaded"
+    },
+    {
+      "label": "AI",
+      "value": "Bring-your-own-key Gemini - we are not in the middle"
+    },
+    {
+      "label": "Insights",
+      "value": "Generated from your CSV; informational only, not professional advice"
+    },
+    {
+      "label": "Price",
+      "value": "$19.99 one-time (Pro); Free tier with soft limits"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "DataPulseLy vs subscription tools",
+    "headers": [
+      "DataPulseLy",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$19.99 once",
+        "$10-30/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "AI with your own key",
+        "AI bundled in the subscription"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Are the AI insights professional advice?",
+      "a": "No. DataPulseLy analyzes the CSV you import and gives AI insights. It is not investment, financial, tax, legal, or any other professional advice or certification, and decisions based on the analysis are your own responsibility. Marked anomalies are flags, not audits or certifications."
+    },
+    {
+      "q": "Where is my data stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded, and the app works offline."
+    },
+    {
+      "q": "How do the AI insights work?",
+      "a": "They use a bring-your-own-key model. Your CSV data is sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes - unlimited local CSV analysis is free, plus up to ~20 AI insights per month. Pro unlocks unlimited AI insights and export."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$19.99 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + CSV analysis with AI insights.",
+  "keywords": [
+    "csv analysis",
+    "data analysis",
+    "spreadsheet",
+    "data insights",
+    "column summary",
+    "data viz",
+    "local",
+    "offline",
+    "privacy",
+    "ai data insights"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "DataPulseLy: Local-first CSV analysis with AI insights, $19.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
