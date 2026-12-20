@@ -1,0 +1,88 @@
+{
+  "name": "DataPulseLy",
+  "modules": [
+    "db",
+    "gemini-extract",
+    "settings",
+    "limit",
+    "datapulsely",
+    "pro"
+  ],
+  "primaryTab": "datapulsely",
+  "modulesCfg": {
+    "db": {
+      "name": "datapulsely",
+      "version": 1,
+      "stores": [
+        {
+          "name": "datasets",
+          "keyPath": "id",
+          "autoIncrement": true,
+          "indexes": [
+            {
+              "name": "name",
+              "keyPath": "name"
+            },
+            {
+              "name": "createdAt",
+              "keyPath": "createdAt"
+            }
+          ]
+        }
+      ]
+    },
+    "settings": {
+      "storageKey": "datapulsely_ai_key",
+      "providers": [
+        {
+          "id": "gemini",
+          "label": "Gemini",
+          "supported": true
+        },
+        {
+          "id": "openai",
+          "label": "OpenAI",
+          "supported": false
+        },
+        {
+          "id": "anthropic",
+          "label": "Anthropic",
+          "supported": false
+        }
+      ]
+    },
+    "limit": {
+      "prefix": "datapulsely_ai_",
+      "max": 20
+    },
+    "datapulsely": {}
+  },
+  "ai": {
+    "required": [
+      "summary"
+    ],
+    "prompt": "You are a data analysis assistant. Based on the column summaries and sample rows provided, explain the data in plain language and flag anything that looks like an anomaly (for example an outlier or a sharp change). Do not give investment, financial, tax, legal, or professional advice, and do not claim the analysis is an audit or certification; decisions remain the user's responsibility. Respond with JSON only: {\"summary\":\"2-4 sentences\",\"anomalies\":[{\"column\":\"name\",\"detail\":\"what looks unusual and why\"}],\"insights\":[\"insight 1\",\"insight 2\"]}. Return JSON only.",
+    "mock": {
+      "summary": "Insights generated from the CSV you imported (demo). They are informational only and are not investment, financial, or professional advice.",
+      "anomalies": [
+        {
+          "column": "amount",
+          "detail": "One value is far above the rest; check whether it is a data-entry error or a real outlier."
+        }
+      ],
+      "insights": [
+        "The average of the numeric column is stable across the range.",
+        "A few rows have missing values in one column; decide whether to fill or drop them."
+      ]
+    }
+  },
+  "vendorFsrs": false,
+  "vendorPdfjs": false,
+  "buyoutLink": "https://snapmark-t3-checkout.pages.dev/?priceId=pri_01ma8grpkh4qrvwkzfkf44frtf&product=datapulsely",
+  "proKey": "datapulsely",
+  "proPrice": "19.99",
+  "about": {
+    "name": "DataPulseLy",
+    "body": "<p>DataPulseLy is a local-first tool. Import a CSV and analyze it locally. No accounts, no servers, no telemetry.</p><h3>AI</h3><p>AI features use a bring-your-own-key model: requests go directly from your browser to the provider you configure (Gemini in v1). We are not in the middle, we do not store your key, and your key is held only for the session.</p><h3>Limits</h3><p>Free plan includes unlimited core features and up to ~20 AI per month (soft limit). Pro removes the AI limit and adds export.</p><h3>Scope</h3><p>DataPulseLy analyzes the CSV you import and gives AI insights. It is not investment, financial, tax, legal, or any other professional advice or certification, and decisions based on the analysis are your own responsibility. Marked anomalies are flags, not audits or certifications. v1 does not include database connections, ETL pipelines, cloud data sources, or a mobile native app.</p>"
+  }
+}
