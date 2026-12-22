@@ -1,7 +1,7 @@
 {
   "name": "DataPulseLy",
   "short_name": "DataPulseLy",
-  "description": "Log feeding, vaccination, weight and care notes for your pets in one local place, see what is due soon, and bring your own Gemini key for AI care tips built from your own records. All data stays on your device. No servers, no accounts, no telemetry.",
+  "description": "Import a CSV, get column summaries and quick charts, and bring your own Gemini key to ask questions about your data and get insights. All data stays on your device. No servers, no accounts, no telemetry.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f7f8fb",
